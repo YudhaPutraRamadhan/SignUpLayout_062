@@ -113,7 +113,11 @@ fun UserLayout(modifier: Modifier) {
                                     selected = text == selectedGender,
                                     onClick = null
                                 )
-                                Text(text = text, style = MaterialTheme.typography.bodyLarge, modifier = Modifier.padding(10.dp))
+                                Text(
+                                    text = text,
+                                    style = MaterialTheme.typography.bodyLarge,
+                                    modifier = Modifier.padding(10.dp)
+                                )
                             }
                         }
                     }
@@ -133,7 +137,11 @@ fun UserLayout(modifier: Modifier) {
                                     selected = text == selectedStatus,
                                     onClick = null
                                 )
-                                Text(text = text, style = MaterialTheme.typography.bodyLarge, modifier = Modifier.padding(10.dp))
+                                Text(
+                                    text = text,
+                                    style = MaterialTheme.typography.bodyLarge,
+                                    modifier = Modifier.padding(10.dp)
+                                )
                             }
                         }
                     }
@@ -157,5 +165,7 @@ fun UserLayout(modifier: Modifier) {
                         Text("Submit")
                     }
                 }
+            }
         }
+    }
 }
