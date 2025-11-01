@@ -50,6 +50,16 @@ fun UserLayout(modifier: Modifier) {
         modifier = Modifier.fillMaxSize(),
         color = LightBlue
     ) {
+        Column(modifier = Modifier.fillMaxSize()) {
+            Box(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .height(100.dp)
+                    .background(Purple80)
+                    .padding(16.dp),
+                contentAlignment = Alignment.BottomStart
+            ) {
 
+            }
     }
 }
