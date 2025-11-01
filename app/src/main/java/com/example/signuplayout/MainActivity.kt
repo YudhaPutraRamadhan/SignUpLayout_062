@@ -20,8 +20,7 @@ class MainActivity : ComponentActivity() {
         setContent {
             SignUpLayoutTheme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
-                    Greeting(
-                        name = "Android",
+                    UserLayout(
                         modifier = Modifier.padding(innerPadding)
                     )
                 }
