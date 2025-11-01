@@ -137,7 +137,25 @@ fun UserLayout(modifier: Modifier) {
                             }
                         }
                     }
+                    Text(
+                        text = "ALAMAT",
+                        fontWeight = FontWeight.Bold,
+                        color = MaterialTheme.colorScheme.onSurface
+                    )
+                    OutlinedTextField(
+                        value = dummyTextValue.value,
+                        onValueChange = dummyOnValueChange,
+                        singleLine = true,
+                        modifier = Modifier.fillMaxWidth(),
+                        label = { Text(text = "Alamat") }
+                    )
 
+                    Button(
+                        onClick = { /* Tidak ada aksi karena statis */ },
+                        modifier = Modifier.fillMaxWidth().height(50.dp),
+                    ) {
+                        Text("Submit")
+                    }
                 }
         }
 }
